@@ -9,7 +9,7 @@
 
 ## 离线手动安装
 
-下载 [Release](https://github.com/tangmingyincheng/thymer-zh-cn/releases/latest) 中的 `Thymer-zh-CN-1.0.0.zip`，解压后点击 Add plugin → Create a plugin。将 `plugin.json` 的全部内容贴入 Configuration，将 `plugin.js` 的全部内容贴入 Custom Code；Custom CSS 留空。点击 Preview 检查，再点保存。不要粘贴到笔记正文，不要把 ZIP 地址填进安装框。
+下载 [Release](https://github.com/tangmingyincheng/thymer-zh-cn/releases/latest) 中的 `Thymer-zh-CN-1.1.0.zip`，解压后点击 Add plugin → Create a plugin。将 `plugin.json` 的全部内容贴入 Configuration，将 `plugin.js` 的全部内容贴入 Custom Code；Custom CSS 留空。点击 Preview 检查，再点保存。不要粘贴到笔记正文，不要把 ZIP 地址填进安装框。
 
 ## 更新与卸载
 

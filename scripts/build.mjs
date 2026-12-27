@@ -9,6 +9,8 @@ assert.equal(config.name, manifest.name);
 assert.match(manifest.version,/^\d+\.\d+\.\d+$/);
 assert.equal(manifest.type,'global');
 assert.ok(Object.values(dictionary).every(t=>typeof t==='string'&&t.trim()));
+assert.equal(text('src/translations.json').trim(),JSON.stringify(dictionary,null,2),'Use formatted JSON without duplicate keys');
+for(const k of Object.keys(dictionary))assert.equal(k,k.trim().toLowerCase().replace(/\s+/g,' '),'Normalize lookup keys');
 const code=text('src/plugin.js').replace('TRANSLATIONS',()=>JSON.stringify(dictionary,null,2)).replace('TYPOGRAPHY',()=>JSON.stringify(text('src/typography.css')));
 assert.ok(Buffer.byteLength(code)+Buffer.byteLength(text(manifest.files.config))<5*1024*1024);
 assert.ok(readFileSync(new URL(manifest.screenshot,root)).length>1000);

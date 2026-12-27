@@ -2,7 +2,7 @@
   "id": "tangmingyincheng.thymer-zh-cn",
   "name": "Thymer Chinese — 简体中文语言包",
   "author": "tangmingyincheng",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "global",
   "description": "Simplified Chinese menus, settings and editor commands with local font fallback. 离线汉化 Thymer 界面，保留笔记原文。",
   "homepage": "https://github.com/tangmingyincheng/thymer-zh-cn",

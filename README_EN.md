@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [Releases](https://github.com/tangmingyincheng/thymer-zh-cn/releases) · [Report an issue](https://github.com/tangmingyincheng/thymer-zh-cn/issues)
 
-An unofficial global plugin for Thymer. It translates interface labels, commands, editor menus, collection controls and settings using 795 local entries and contextual rules. It does not use a translation API or write to note records.
+An unofficial global plugin for Thymer. It translates interface labels, commands, editor menus, collection controls and settings using 1,986 local entries and contextual rules. It does not use a translation API or write to note records.
 
 ![Localized theme preferences](assets/screenshots/settings.png)
 
@@ -22,7 +22,7 @@ For manual installation, unzip the release, create a global plugin and paste `pl
 
 The plugin observes rendered UI elements locally. It leaves ambiguous names and code alone where possible. It does not upload content, download fonts or change Thymer sync. Installed fonts are used in order: PingFang SC, Noto Sans SC / CJK SC, Source Han Sans, Microsoft YaHei, then the theme fallback. No fonts are distributed.
 
-Tested in Ego Lite on Windows. UI updates, other clients, third-party plugins and uncommon dialogs may have untranslated strings. Command search may still need the original English keywords. Please redact private content in issue reports.
+Tested in Ego Lite on Windows. Previewed, saved and read back via Thymer Desktop 1.0.20 MCP. Native windows, third-party plugins and uncommon dialogs may have untranslated strings. Command search and date input may still need English keywords. Please redact private content in issue reports.
 
 ## Contributing
 
