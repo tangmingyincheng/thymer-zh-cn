@@ -1,0 +1,53 @@
+/* Thymer 简体中文语言包 · 中文界面字形。每个字形仅覆盖中文，数字和西文交还主题。 */
+@font-face {
+  font-family: ThymerZhRegular;
+  src: local('PingFangSC-Regular'), local('苹方-简 常规体'), local('Noto-Sans-SC'), local('Noto Sans SC'), local('NotoSansCJKsc-Regular'), local('SourceHanSansSC-Regular'), local('MicrosoftYaHeiUI'), local('Microsoft YaHei');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FF01-FF0F,U+FF1A-FF20,U+FF3B-FF40,U+FF5B-FF65;
+}
+@font-face {
+  font-family: ThymerZhMedium;
+  src: local('PingFangSC-Medium'), local('苹方-简 中黑体'), local('Noto-Sans-SC-Medium'), local('Noto Sans SC Medium'), local('NotoSansCJKsc-Medium'), local('SourceHanSansSC-Medium'), local('MicrosoftYaHeiUI'), local('Microsoft YaHei');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FF01-FF0F,U+FF1A-FF20,U+FF3B-FF40,U+FF5B-FF65;
+}
+@font-face {
+  font-family: ThymerZhSemibold;
+  src: local('PingFangSC-Semibold'), local('苹方-简 中粗体'), local('Noto-Sans-SC-SemiBold'), local('Noto Sans SC SemiBold'), local('Noto-Sans-SC-Bold'), local('NotoSansCJKsc-Bold'), local('SourceHanSansSC-Bold'), local('MicrosoftYaHeiUI-Bold'), local('Microsoft YaHei Bold');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+3000-303F,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FF01-FF0F,U+FF1A-FF20,U+FF3B-FF40,U+FF5B-FF65;
+}
+/* 400 · 导航、菜单、提示、状态栏。只选文字控件，不覆盖编辑器。 */
+:is(.sidebar-item:not(.sidebar-item-heading) > .sidebar-item-label,.panel-tab--title,.panel-tab--collection-name,
+    .statusbar--kbd-label,.statusbar--safe-mode,.modal-tab,.settings-nav-label,
+    .mcp-card p,.mirror-info-text,.export-option p,.mcp-hint,.cmdpal--inline-input,
+    .autocomplete--option-label,.autocomplete--option-right,.settings-detail-p p,
+    .settings-detail-p .text-details,.settings-theme-option > span,.form-field > label,
+    .modal-p-embedded .id--form > p,.modal-p-embedded .form-field p,
+    .id--db-label,.id--draft-status,.id--buttons-container .id--banner,
+    .plugin-name,.plugin-actions .text-xsmall,.toaster-message,.toaster .id--message,
+    .cmdpal--input,.query-input--field,.input-widget--input,.id--plugin-search,
+    input[name=settings-search],.tasks-view-group-toggle > span):where(:not(.ti,.kbd)) {
+  font-family: ThymerZhRegular, var(--font-sans, sans-serif) !important;
+}
+/* 500 · 分类及小标题 */
+:is(.sidebar-item-heading > .sidebar-item-label,.settings-nav-section,
+    .settings-section-heading,.settings-action-title,.toaster-title) {
+  font-family: ThymerZhMedium, var(--font-sans, sans-serif) !important;
+}
+/* 600 · 页面标题及对话框标题 */
+:is(.id--panel-title .id--h1,.modal-h1,.settings-dialog-nav-title,
+    .settings-page-title,.settings-detail-p > h1,.modal-p-embedded .id--form > h1) {
+  font-family: ThymerZhSemibold, var(--modal-h1-font, var(--font-sans, sans-serif)) !important;
+}
+/* 600 · 操作按钮；不选图标按钮、导航列表和快捷键 */
+:is(.id--panel-buttons button,.input-widget--buttons button,.settings-detail-p button,
+    .shortcuts-editor-actions button,.modal-footer button,.modal-buttons button,
+    .dialog-buttons button,.plugins-panel .id--add-plugin,.id--ok-button,.id--trash-btn,
+    .tasks-view .records-view-switcher-button,.settings-theme-segment-button,
+    .button-primary,.button-normal):not(.ti,.settings-theme-option,.settings-nav-item) {
+  font-family: ThymerZhSemibold, var(--font-sans, sans-serif) !important;
+}
